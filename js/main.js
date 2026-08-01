@@ -12,6 +12,13 @@ fetch("publications.json")
     data.publications.forEach((pub) => {
       const li = document.createElement("li");
 
+      const year = document.createElement("span");
+      year.className = "pub-year";
+      year.textContent = pub.year || "";
+
+      const body = document.createElement("div");
+      body.className = "pub-body";
+
       const title = document.createElement("div");
       title.className = "pub-title";
       if (pub.url) {
@@ -36,11 +43,11 @@ fetch("publications.json")
           meta.appendChild(span);
         }
       );
-      meta.appendChild(document.createTextNode(" · "));
+      meta.appendChild(document.createTextNode(" — "));
 
       const venue = document.createElement("span");
       venue.className = "pub-venue";
-      venue.textContent = pub.venue + " (" + pub.year + ")";
+      venue.textContent = pub.venue;
       meta.appendChild(venue);
 
       if (pub.citations > 0) {
@@ -51,8 +58,10 @@ fetch("publications.json")
         meta.appendChild(cites);
       }
 
-      li.appendChild(title);
-      li.appendChild(meta);
+      body.appendChild(title);
+      body.appendChild(meta);
+      li.appendChild(year);
+      li.appendChild(body);
       list.appendChild(li);
     });
   })

@@ -5,34 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Md Fayaz Bin Hossen — PhD Student, Vision Lab, Old Dominion University</title>
   <meta name="description" content="Md Fayaz Bin Hossen is a PhD student in Electrical and Computer Engineering at the Vision Lab, Old Dominion University, working on machine learning, deep learning, and computer vision.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>F</text></svg>">
 </head>
 <body>
 
-<div class="page">
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">M·F·B·H</a>
+    <div class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
 
-  <header class="intro" id="top">
+<div class="page" id="top">
+
+  <header class="intro">
     <div class="intro-text">
-      <h1>Md Fayaz Bin Hossen</h1>
-      <p>
-        I am a PhD student in Electrical and Computer Engineering at
-        <a href="https://www.odu.edu/" target="_blank" rel="noopener">Old Dominion University</a>,
-        where I work in the
-        <a href="https://sites.wp.odu.edu/VisionLab/" target="_blank" rel="noopener">Vision Lab</a>
-        advised by Dr.&nbsp;Khan&nbsp;M.&nbsp;Iftekharuddin. My current project is a
-        <em>3D digital twin reconstruction of street flooding</em>.
+      <p class="kicker">PhD Student · Vision Lab · Old Dominion University</p>
+      <h1>Md Fayaz<br>Bin Hossen</h1>
+      <p class="lede">
+        I study how deep networks can recover the physical world —
+        working on a <em>3D digital twin reconstruction of street flooding</em>
+        in the <a href="https://sites.wp.odu.edu/VisionLab/" target="_blank" rel="noopener">Vision Lab</a>,
+        advised by Dr.&nbsp;Khan&nbsp;M.&nbsp;Iftekharuddin.
       </p>
-      <p>
-        Before my PhD, I earned an MS in Computer Science from Old Dominion University
+      <p class="bio">
+        Before my PhD in Electrical and Computer Engineering, I earned an MS in Computer
+        Science from <a href="https://www.odu.edu/" target="_blank" rel="noopener">Old Dominion University</a>
         and a BS in Computer Science and Engineering from
-        <a href="https://www.ruet.ac.bd/" target="_blank" rel="noopener">Rajshahi University of Engineering &amp; Technology</a>,
-        Bangladesh.
+        <a href="https://www.ruet.ac.bd/" target="_blank" rel="noopener">Rajshahi University of Engineering &amp; Technology</a>, Bangladesh.
       </p>
       <p class="intro-links">
-        <a href="mailto:mhoss006@odu.edu">Email</a> <span>/</span>
-        <a href="https://scholar.google.com/citations?user=_ZuGWFoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a> <span>/</span>
-        <a href="https://github.com/fayaz1123" target="_blank" rel="noopener">GitHub</a> <span>/</span>
+        <a href="mailto:mhoss006@odu.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=_ZuGWFoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://github.com/fayaz1123" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/md-fayaz-bin-hossen-b045b8b5/" target="_blank" rel="noopener">LinkedIn</a>
       </p>
     </div>
@@ -42,19 +56,26 @@
   </header>
 
   <section id="research">
-    <h2>Research</h2>
+    <div class="section-head">
+      <span class="section-label">01 — Research</span>
+    </div>
+    <p class="research-lede">
+      Machine learning, deep learning, and computer vision — with a focus on
+      <em>inverse problems</em> and <em>3D scene understanding</em>.
+    </p>
     <p>
-      I am interested in <strong>machine learning</strong>, <strong>deep learning</strong>,
-      and <strong>computer vision</strong>. Much of my work centers on deep learning for
-      inverse problems and 3D scene understanding — extracting physics quantities with
-      variational autoencoder inverse mappers, estimating terrain from single images,
-      segmenting brain tumors in volumetric MRI, and reconstructing urban flooding as a
-      3D digital twin.
+      Much of my work asks how neural networks can infer hidden physical structure from
+      indirect observations: extracting Compton form factors with variational autoencoder
+      inverse mappers, estimating terrain elevation from single satellite images,
+      segmenting and synthesizing brain tissue in volumetric MRI, and reconstructing
+      urban flooding as a physically grounded digital twin.
     </p>
   </section>
 
   <section id="publications">
-    <h2>Publications</h2>
+    <div class="section-head">
+      <span class="section-label">02 — Publications</span>
+    </div>
     <ol class="pub-list" id="pub-list">
       <noscript>
         <li>JavaScript is disabled — please see my
@@ -65,58 +86,79 @@
   </section>
 
   <section id="projects">
-    <h2>Projects</h2>
-
-    <div class="project">
-      <h3><a href="https://github.com/fayaz1123/PINN-Bathemetry" target="_blank" rel="noopener">PINN-Bathymetry</a></h3>
-      <p>
-        Physics-informed neural networks for bathymetry: generates smooth terrains,
-        solves the 2D shallow water equations, and trains a PINN to match the numerical
-        solution, with side-by-side comparison reports, plots, and videos.
-        <span class="project-lang">Python · PyTorch</span>
-      </p>
+    <div class="section-head">
+      <span class="section-label">03 — Projects</span>
     </div>
 
-    <div class="project">
-      <h3><a href="https://github.com/fayaz1123/DeepDSPnet" target="_blank" rel="noopener">DeepDSPNet</a></h3>
-      <p>
-        Monocular satellite terrain estimation: a multi-stream deep learning framework
-        that fuses RGB texture, edges, and MiDaS monocular depth priors to predict 3D
-        digital elevation models from single-view satellite imagery.
-        <span class="project-lang">Python · Deep Learning</span>
-      </p>
-    </div>
+    <div class="project-list">
 
-    <div class="project">
-      <h3><a href="https://github.com/fayaz1123/Brain-Tumor-Seg" target="_blank" rel="noopener">Brain-Tumor-Seg</a></h3>
-      <p>
-        3D brain tumor segmentation framework for the ASNR-MICCAI BraTS 2023 SSA
-        Challenge: a MedNeXt backbone refined by a CorrDiff latent-diffusion module
-        (VQ-VAE + DDPM), with GliGAN on-the-fly augmentation and full BraTS metrics
-        for enhancing tumor, tumor core, and whole tumor.
-        <span class="project-lang">Python · PyTorch · Medical Imaging</span>
-      </p>
-    </div>
+      <article class="project">
+        <span class="project-no">I</span>
+        <div class="project-body">
+          <h3><a href="https://github.com/fayaz1123/PINN-Bathemetry" target="_blank" rel="noopener">PINN-Bathymetry</a></h3>
+          <p>
+            Physics-informed neural networks for bathymetry: generates smooth terrains,
+            solves the 2D shallow water equations, and trains a PINN to match the
+            numerical solution, with side-by-side comparison reports, plots, and videos.
+          </p>
+          <span class="project-tags">Python · PyTorch</span>
+        </div>
+      </article>
 
-    <div class="project">
-      <h3><a href="https://github.com/fayaz1123/Brats-Ped" target="_blank" rel="noopener">BraTS-Ped</a></h3>
-      <p>
-        Training and prediction pipeline for pediatric brain tumor segmentation
-        (BraTS-PED challenge): volumetric data loading, label analysis, model
-        training, and inference on multi-parametric pediatric MRI.
-        <span class="project-lang">Python · Medical Imaging</span>
-      </p>
-    </div>
+      <article class="project">
+        <span class="project-no">II</span>
+        <div class="project-body">
+          <h3><a href="https://github.com/fayaz1123/DeepDSPnet" target="_blank" rel="noopener">DeepDSPNet</a></h3>
+          <p>
+            Monocular satellite terrain estimation: a multi-stream deep learning framework
+            that fuses RGB texture, edges, and MiDaS monocular depth priors to predict 3D
+            digital elevation models from single-view satellite imagery.
+          </p>
+          <span class="project-tags">Python · Deep Learning</span>
+        </div>
+      </article>
 
-    <div class="project">
-      <h3><a href="https://github.com/fayaz1123/Local-synthesis" target="_blank" rel="noopener">Local-Synthesis</a></h3>
-      <p>
-        3D U-Net for the BraTS 2023 Local Synthesis Challenge: inpaints the
-        tumor-voided region of T1 brain MRI to synthesize healthy-looking tissue,
-        using patch-based training, synthetic mask augmentation, and a combined
-        L1 + MSE + 3D-SSIM loss.
-        <span class="project-lang">Python · Generative Models</span>
-      </p>
+      <article class="project">
+        <span class="project-no">III</span>
+        <div class="project-body">
+          <h3><a href="https://github.com/fayaz1123/Brain-Tumor-Seg" target="_blank" rel="noopener">Brain-Tumor-Seg</a></h3>
+          <p>
+            3D brain tumor segmentation framework for the ASNR-MICCAI BraTS 2023 SSA
+            Challenge: a MedNeXt backbone refined by a CorrDiff latent-diffusion module
+            (VQ-VAE + DDPM), with GliGAN on-the-fly augmentation and full BraTS metrics
+            for enhancing tumor, tumor core, and whole tumor.
+          </p>
+          <span class="project-tags">Python · PyTorch · Medical Imaging</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <span class="project-no">IV</span>
+        <div class="project-body">
+          <h3><a href="https://github.com/fayaz1123/Brats-Ped" target="_blank" rel="noopener">BraTS-Ped</a></h3>
+          <p>
+            Training and prediction pipeline for pediatric brain tumor segmentation
+            (BraTS-PED challenge): volumetric data loading, label analysis, model
+            training, and inference on multi-parametric pediatric MRI.
+          </p>
+          <span class="project-tags">Python · Medical Imaging</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <span class="project-no">V</span>
+        <div class="project-body">
+          <h3><a href="https://github.com/fayaz1123/Local-synthesis" target="_blank" rel="noopener">Local-Synthesis</a></h3>
+          <p>
+            3D U-Net for the BraTS 2023 Local Synthesis Challenge: inpaints the
+            tumor-voided region of T1 brain MRI to synthesize healthy-looking tissue,
+            using patch-based training, synthetic mask augmentation, and a combined
+            L1 + MSE + 3D-SSIM loss.
+          </p>
+          <span class="project-tags">Python · Generative Models</span>
+        </div>
+      </article>
+
     </div>
 
     <p class="section-note">
@@ -125,17 +167,21 @@
   </section>
 
   <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      <a href="mailto:mhoss006@odu.edu">mhoss006@odu.edu</a> ·
-      <a href="https://sites.wp.odu.edu/VisionLab/" target="_blank" rel="noopener">Vision Lab, Old Dominion University</a>, Norfolk, VA
+    <div class="section-head">
+      <span class="section-label">04 — Contact</span>
+    </div>
+    <p class="contact-line">
+      <a href="mailto:mhoss006@odu.edu">mhoss006@odu.edu</a>
+      <span class="sep">·</span>
+      <a href="https://sites.wp.odu.edu/VisionLab/" target="_blank" rel="noopener">Vision Lab, Old Dominion University</a>
+      <span class="sep">·</span>
+      Norfolk, Virginia
     </p>
   </section>
 
   <footer class="footer">
-    <p>© <span id="year">2026</span> Md Fayaz Bin Hossen · Design inspired by
-      <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron's website</a>.
-    </p>
+    <p>© <span id="year">2026</span> Md Fayaz Bin Hossen — Design inspired by
+      <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron's website</a></p>
   </footer>
 
 </div>
