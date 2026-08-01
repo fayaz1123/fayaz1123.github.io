@@ -310,6 +310,44 @@ section p { margin-bottom: 0.9rem; color: var(--ink-soft); }
   color: var(--muted);
 }
 
+/* ---------- Certifications ---------- */
+.cert-list { list-style: none; }
+
+.cert-list li {
+  display: grid;
+  grid-template-columns: 4.8rem 1fr;
+  gap: 1.2rem;
+  padding: 0.95rem 0;
+}
+
+.cert-list li + li { border-top: 1px solid var(--rule); }
+
+.cert-year {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.cert-body a {
+  font-size: 1.08rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.cert-body a:hover { color: var(--accent); }
+
+.cert-issuer {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+
 /* ---------- Contact & Footer ---------- */
 .contact-line { font-size: 1.05rem; }
 .contact-line .sep { color: var(--rule-strong); margin: 0 0.5rem; }
@@ -346,7 +384,7 @@ section p { margin-bottom: 0.9rem; color: var(--ink-soft); }
   .nav-inner { flex-direction: column; gap: 0.5rem; align-items: center; }
   .nav-links { gap: 1.1rem; }
 
-  .pub-list li, .project { grid-template-columns: 1fr; gap: 0.2rem; }
+  .pub-list li, .project, .cert-list li { grid-template-columns: 1fr; gap: 0.2rem; }
   .pub-year { font-size: 0.95rem; }
   .project-no { display: none; }
 }
