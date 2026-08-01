@@ -1,0 +1,54 @@
+{
+  "updated": "2026-08-01",
+  "scholar_url": "https://scholar.google.com/citations?user=_ZuGWFoAAAAJ&hl=en",
+  "publications": [
+    {
+      "title": "CoMNeT: A MedNeXt-CorrDiff Framework for Volumetric Brain Tumor Segmentation",
+      "authors": "M. L. Evans, M. F. B. Hossen, M. D. S. Sadique, W. Farzana, K. M. Iftekharuddin",
+      "venue": "arXiv preprint arXiv:2606.15305",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.15305",
+      "citations": 0
+    },
+    {
+      "title": "Variational Autoencoder Inverse Mapper for Extraction of Compton Form Factors: Benchmarks and Conditional Learning",
+      "authors": "D. Adams, M. F. B. Hossen, J. Bautista, Y. Li, G.-W. Chern, S. Liuti, M. Boer, M. Čuić, et al.",
+      "venue": "Monte Carlo Methods and Applications, 32(2)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2408.11681",
+      "citations": 4
+    },
+    {
+      "title": "Material Parameter Estimation for a Viscoelastic Stenosis Model Using a Variational Autoencoder Inverse Mapper",
+      "authors": "C. Kruse, M. Sosonkina, M. F. B. Hossen, Y. Li",
+      "venue": "Journal of Inverse and Ill-posed Problems, 33(5), 617–632",
+      "year": 2025,
+      "url": "https://doi.org/10.1515/jiip-2024-0055",
+      "citations": 0
+    },
+    {
+      "title": "An Overview of Generative Adversarial Networks and Their Variants",
+      "authors": "M. F. B. Hossen, S. Ummie, M. E. Rahman, M. N. A. Siddiky, M. R. Rahman",
+      "venue": "Preprints.org",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?user=_ZuGWFoAAAAJ&hl=en",
+      "citations": 1
+    },
+    {
+      "title": "Optimizing AI Language Models: A Study of ChatGPT-4 vs. ChatGPT-4o",
+      "authors": "M. N. A. Siddiky, M. E. Rahman, M. F. B. Hossen, M. R. Rahman, M. S. Jaman",
+      "venue": "Preprints.org",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?user=_ZuGWFoAAAAJ&hl=en",
+      "citations": 16
+    },
+    {
+      "title": "Bayesian Neural Network Variational Autoencoder Inverse Mapper (BNN-VAIM) and Its Application in Compton Form Factors Extraction",
+      "authors": "M. F. B. Hossen, T. Alghamdi, M. Almaeen, Y. Li",
+      "venue": "Journal of Instrumentation, 19(08), C08003",
+      "year": 2024,
+      "url": "https://doi.org/10.1088/1748-0221/19/08/C08003",
+      "citations": 1
+    }
+  ]
+}

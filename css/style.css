@@ -1,0 +1,145 @@
+/* Minimal academic style, inspired by (not copied from) jonbarron.info:
+   narrow centered column, flat sections, circular portrait, slash link row. */
+
+:root {
+  --text: #333333;
+  --muted: #777777;
+  --link: #1a5c9e;
+  --link-hover: #b3641c;
+  --rule: #e8e6e1;
+  --highlight: #f3f7fb;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Charter", "Iowan Old Style", Georgia, serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  background: #ffffff;
+  line-height: 1.6;
+  font-size: 15.5px;
+  padding: 0 1.25rem;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 0 2rem;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); }
+
+strong { font-weight: 600; }
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.intro-text { flex: 1.7; }
+
+.intro-text h1 {
+  font-family: var(--serif);
+  font-size: 2.1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+}
+
+.intro-text p { margin-bottom: 0.85rem; }
+
+.intro-links { font-size: 0.95rem; }
+.intro-links span { color: var(--muted); margin: 0 0.25rem; }
+
+.intro-photo { flex: 1; text-align: center; }
+
+.portrait {
+  width: 100%;
+  max-width: 230px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ---------- Sections ---------- */
+section { margin-bottom: 2.5rem; }
+
+h2 {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+section p { margin-bottom: 0.85rem; }
+
+.section-note { font-size: 0.88rem; color: var(--muted); }
+
+/* ---------- Publications ---------- */
+.pub-list { list-style: none; }
+
+.pub-list li { padding: 0.7rem 0; }
+
+.pub-list li + li { border-top: 1px solid var(--rule); }
+
+.pub-title { font-weight: 600; }
+.pub-title a { color: var(--link); }
+.pub-title a:hover { color: var(--link-hover); }
+
+.pub-meta { font-size: 0.9rem; color: var(--muted); margin-top: 0.1rem; }
+.pub-meta .self { font-weight: 600; color: var(--text); }
+.pub-venue { font-style: italic; }
+
+.pub-cites {
+  display: inline-block;
+  margin-left: 0.45rem;
+  background: var(--highlight);
+  color: var(--link);
+  border-radius: 3px;
+  padding: 0 0.4rem;
+  font-size: 0.8rem;
+}
+
+/* ---------- Projects ---------- */
+.project { padding: 0.7rem 0; }
+
+.project + .project { border-top: 1px solid var(--rule); }
+
+.project h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.15rem; }
+
+.project p { font-size: 0.95rem; margin-bottom: 0; }
+
+.project-lang {
+  display: block;
+  font-size: 0.83rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .page { padding-top: 2rem; }
+  .intro { flex-direction: column-reverse; text-align: left; gap: 1.5rem; }
+  .intro-photo { width: 100%; }
+  .portrait { max-width: 180px; }
+  .intro-text h1 { text-align: center; font-size: 1.8rem; }
+}
